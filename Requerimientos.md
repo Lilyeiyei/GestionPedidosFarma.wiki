@@ -19,7 +19,6 @@
 |10.  | Una vez el pedido esté en estado "Procesado", el sistema no debe permitir modificaciones ni eliminación del mismo. |
 |11.  | El sistema debe generar un número de factura único por cada pedido aprobado. |
 |12.  | El sistema debe calcular automáticamente el total del pedido según la cantidad y precio de los productos seleccionados. |
-|13.  | El sistema debe mostrar un listado general de pedidos con la siguiente información: Estado, ID Cliente, Nombre Cliente, Número de Factura, ID Producto, Nombre Producto, Cantidad, Total Pagado, Ciudad y Dirección. |
-|14.  | El sistema debe permitir consultar el historial de pedidos realizados por un cliente. |
-|15.  | El sistema debe descontar automáticamente del cupo de crédito del cliente el valor total del pedido cuando el pago sea aprobado. |
-|16.  | El sistema debe notificar al cliente cuando el pago sea rechazado por insuficiencia de cupo. |
+|13.  | El sistema debe mostrar un listado general de pedidos con la siguiente información: Fecha Pedido, Estado, ID Cliente, Nombre Cliente, Número de Factura, ID Producto, Nombre Producto, Cantidad, Total Pagado, Ciudad y Dirección. |
+|14.  | El sistema debe descontar automáticamente del cupo de crédito del cliente el valor total del pedido cuando el pago sea aprobado. |
+|15.  | El sistema debe notificar al cliente cuando el pago sea rechazado por insuficiencia de cupo. |
