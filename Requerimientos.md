@@ -3,7 +3,7 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Juan José Pérez Franco|Lilyeiyei||02/17/2026|
+|Juan José Pérez Franco|Diego Alejandro Fernandez Rodriguez||02/17/2026|
 
 | Nro. | Descripción |
 |-|-|
