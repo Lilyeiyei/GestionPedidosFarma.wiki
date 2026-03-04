@@ -1,10 +1,10 @@
 # Borrador
-| Código| Nombre | Responsable | 
-|-------------------------|---------------|----|
-| [HU001](HU001) | Crear álbum  |  @Vinni |
-| [HU005](HU005) | Ver información del álbum | @Vinni |
-| [HU00N](HU00N) | | @Vinni |
-| [HU00M](HU00M) | | @Vinni |
+| Código| Nombre | PU | Responsable | 
+|-------------------------|---------|------|----|
+| [HU001](HU001) | Crear álbum  | M | @Vinni |
+| [HU005](HU005) | Ver información del álbum | M | @Vinni |
+| [HU00N](HU00N) | | S | @Vinni |
+| [HU00M](HU00M) | | XS | @Vinni |
 
 
 ### Información complementaria
