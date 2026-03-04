@@ -1,6 +1,6 @@
 # Borrador
-| Código| Nombre | PU | Prioridad | Responsable | 
-|-------------------------|---------|------|----|
+| Código| Nombre | PU |  Prioridad  | Responsable | 
+|------------|-------------|---------|------|----|
 | [HU001](HU001) | Crear álbum  | M | Baja | @Vinni |
 | [HU005](HU005) | Ver información del álbum | M | Media | @Vinni |
 | [HU00N](HU00N) | | S | Alta | @Vinni |
