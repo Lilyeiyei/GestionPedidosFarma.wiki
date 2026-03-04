@@ -1,10 +1,13 @@
 # Borrador
-| Código| Nombre | PU | Responsable | 
+| Código| Nombre | PU | Prioridad | Responsable | 
 |-------------------------|---------|------|----|
-| [HU001](HU001) | Crear álbum  | M | @Vinni |
-| [HU005](HU005) | Ver información del álbum | M | @Vinni |
-| [HU00N](HU00N) | | S | @Vinni |
-| [HU00M](HU00M) | | XS | @Vinni |
+| [HU001](HU001) | Crear álbum  | M | Baja | @Vinni |
+| [HU005](HU005) | Ver información del álbum | M | Media | @Vinni |
+| [HU00N](HU00N) | | S | Alta | @Vinni |
+| [HU00M](HU00M) | | XS | Media | @Vinni |
+
+PU = A dificultad de la HU
+
 
 
 ### Información complementaria
