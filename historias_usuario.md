@@ -15,12 +15,12 @@ La descripción de las historias de usuario deberían implementar unos criterios
 [Generalidades_INVEST.pdf](https://github.com/user-attachments/files/19255640/Generalidades_INVEST.pdf)
 
 
-----
+---
 
 # Revisión
 
-|Criterio|Comentario|Realizado por|Solucionado|
-|-------|----------|-----------|-----------|
+| Criterio | Comentario | Realizado por | Solucionado |
+|----------|------------|---------------|-------------|
 |  Completo | <<Comentario>>  |  @Usuario | <<Si/No>> |
 |  Consistente | <<Comentario>>  |  @Usuario | <<Si/No>> |
 |  Negociable | <<Comentario>>  |  @Usuario | <<Si/No>> |
