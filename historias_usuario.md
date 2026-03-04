@@ -13,3 +13,18 @@ PU = A dificultad de la HU
 ### Información complementaria
 La descripción de las historias de usuario deberían implementar unos criterios mínimos llamados en metodología ágil como INVEST, descargue el documento y revise conceptos y ejemplos. 
 [Generalidades_INVEST.pdf](https://github.com/user-attachments/files/19255640/Generalidades_INVEST.pdf)
+
+
+----
+
+# Revisión
+
+|Criterio|Comentario|Realizado por|Solucionado|
+|-------|----------|-----------|-----------|
+|  Completo | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Consistente | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Negociable | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Valiosa | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Estimable | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Pequeña | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Comprobable | <<Comentario>>  |  @Usuario | <<Si/No>> |
