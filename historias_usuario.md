@@ -21,10 +21,10 @@ La descripción de las historias de usuario deberían implementar unos criterios
 
 | Criterio | Comentario | Realizado por | Solucionado |
 |----------|------------|---------------|-------------|
-|  Completo | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Consistente | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Negociable | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Valiosa | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Estimable | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Pequeña | <<Comentario>>  |  @Usuario | <<Si/No>> |
-|  Comprobable | <<Comentario>>  |  @Usuario | <<Si/No>> |
+|  Completo | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Consistente | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Negociable | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Valiosa | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Estimable | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Pequeña | << Comentario >>  |  @Usuario | <<Si/No>> |
+|  Comprobable | << Comentario >>  |  @Usuario | <<Si/No>> |
