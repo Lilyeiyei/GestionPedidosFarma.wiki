@@ -1,5 +1,3 @@
-# HU001 - Registro de cliente
-
 **Como** cliente de la droguería  
 **Quiero** registrarme en el sistema ingresando mis datos personales  
 **Para** poder utilizar el aplicativo y realizar pedidos de productos farmacéuticos.
