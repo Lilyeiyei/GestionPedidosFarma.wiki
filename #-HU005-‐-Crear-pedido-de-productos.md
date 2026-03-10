@@ -1,5 +1,3 @@
-# HU005 - Crear pedido de productos
-
 **Como** cliente  
 **Quiero** crear un pedido seleccionando productos farmacéuticos  
 **Para** comprar productos al laboratorio utilizando mi cupo de crédito.
