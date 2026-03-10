@@ -7,18 +7,21 @@
 
 | Nro. | Descripción |
 |-|-|
-|1.  | El sistema debe permitir al cliente registrarse en el aplicativo con nombre, identificación, ciudad y dirección.| 
-|2.  | El sistema debe permitir al cliente iniciar sesión mediante credenciales previamente registradas. |
-|3.  | El sistema debe permitir al cliente crear un pedido de productos farmacéuticos seleccionando producto, cantidad y dirección de entrega. |
-|4.  | Cuando el cliente crea un pedido, el sistema debe asignar automáticamente el estado "Pendiente". |
-|5.  | El sistema debe permitir al cliente modificar un pedido únicamente cuando este se encuentre en estado "Pendiente". |
-|6.  | El sistema debe permitir al cliente eliminar un pedido únicamente cuando este se encuentre en estado "Pendiente". |
-|7.  | El sistema debe validar que el cliente tenga cupo de crédito disponible antes de aprobar el pago del pedido. |
-|8.  | El sistema debe permitir al cliente realizar el pago del pedido utilizando su cupo de crédito registrado en el aplicativo. |
-|9.  | Si el pago es aprobado, el sistema debe cambiar automáticamente el estado del pedido a "Procesado". |
-|10.  | Una vez el pedido esté en estado "Procesado", el sistema no debe permitir modificaciones ni eliminación del mismo. |
-|11.  | El sistema debe generar un número de factura único por cada pedido aprobado. |
-|12.  | El sistema debe calcular automáticamente el total del pedido según la cantidad y precio de los productos seleccionados. |
-|13.  | El sistema debe mostrar un listado general de pedidos con la siguiente información: Fecha Pedido, Estado, ID Cliente, Nombre Cliente, Número de Factura, ID Producto, Nombre Producto, Cantidad, Total Pagado, Ciudad y Dirección. |
-|14.  | El sistema debe descontar automáticamente del cupo de crédito del cliente el valor total del pedido cuando el pago sea aprobado. |
-|15.  | El sistema debe notificar al cliente cuando el pago sea rechazado por insuficiencia de cupo. |
+|1.| El sistema debe permitir al cliente registrarse en el aplicativo ingresando los siguientes datos obligatorios: nombre completo, número de identificación, ciudad y dirección de residencia. El sistema debe almacenar esta información en la base de datos para permitir el uso posterior del aplicativo.|
+|2.| El sistema debe permitir al cliente iniciar sesión en el aplicativo ingresando número de identificación y contraseña previamente registrados en el sistema.|
+|3.| El sistema debe validar que el número de identificación y la contraseña ingresados por el cliente coincidan con los datos almacenados en la base de datos antes de permitir el acceso al sistema.|
+|4.| El sistema debe permitir al cliente crear un pedido seleccionando uno o varios productos farmacéuticos disponibles, indicando para cada producto la cantidad solicitada y la dirección de entrega del pedido.|
+|5.| Cuando el cliente cree un pedido, el sistema debe registrar automáticamente la fecha del pedido y asignar el estado inicial "Pendiente" al pedido creado.|
+|6.| El sistema debe permitir al cliente modificar los productos seleccionados, las cantidades solicitadas o la dirección de entrega de un pedido únicamente cuando el estado del pedido sea "Pendiente".|
+|7.| El sistema debe permitir al cliente eliminar un pedido únicamente cuando el estado del pedido sea "Pendiente", antes de que el pago sea procesado.|
+|8.| El sistema debe calcular automáticamente el valor total del pedido multiplicando el precio unitario de cada producto por la cantidad solicitada y sumando el valor total de todos los productos incluidos en el pedido.|
+|9.| El sistema debe permitir al cliente realizar el pago de un pedido utilizando el cupo de crédito disponible asociado a su cuenta dentro del aplicativo.|
+|10.| Antes de aprobar el pago de un pedido, el sistema debe verificar que el cupo de crédito disponible del cliente sea mayor o igual al valor total del pedido.|
+|11.| Si el cupo de crédito disponible del cliente es suficiente para cubrir el valor total del pedido, el sistema debe aprobar el pago y cambiar automáticamente el estado del pedido a "Procesado".|
+|12.| Si el cupo de crédito disponible del cliente es insuficiente para cubrir el valor total del pedido, el sistema debe rechazar el pago del pedido y mantener el estado del pedido como "Pendiente".|
+|13.| Cuando el pago de un pedido sea aprobado, el sistema debe generar automáticamente un número de factura único asociado al pedido procesado.|
+|14.| Cuando el pago del pedido sea aprobado, el sistema debe descontar automáticamente del cupo de crédito disponible del cliente el valor total correspondiente al pedido procesado.|
+|15.| Una vez un pedido se encuentre en estado "Procesado", el sistema no debe permitir la modificación ni eliminación del pedido por parte del cliente.|
+|16.| El sistema debe permitir consultar un listado general de pedidos mostrando la siguiente información: Fecha del pedido, Estado del pedido, ID del cliente, Nombre del cliente, Número de factura, ID del producto, Nombre del producto, Cantidad solicitada, Valor pagado, Ciudad y Dirección de entrega.|
+|17.| El sistema debe permitir generar un archivo en formato Excel (.xlsx) con el listado de pedidos incluyendo los siguientes campos: Fecha del pedido, Número de pedido, Estado del pedido, Número de factura, ID del cliente, Nombre del cliente, ID del producto, Nombre del producto, Cantidad y Valor pagado.|
+|18.| El sistema debe mostrar una notificación al cliente indicando que el pago del pedido fue rechazado cuando el cupo de crédito disponible sea insuficiente para cubrir el valor total del pedido.|
