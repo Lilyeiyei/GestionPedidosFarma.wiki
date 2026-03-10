@@ -1,5 +1,3 @@
-# HU002 - Inicio de sesión
-
 **Como** cliente registrado  
 **Quiero** iniciar sesión en el sistema con mis credenciales  
 **Para** acceder a las funcionalidades del aplicativo.
