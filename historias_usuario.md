@@ -1,30 +1,12 @@
-# Borrador
 | Código| Nombre | PU |  Prioridad  | Responsable | 
 |------------|-------------|---------|------|----|
-| [HU001](HU001) | Crear álbum  | M | Baja | @Vinni |
-| [HU005](HU005) | Ver información del álbum | M | Media | @Vinni |
-| [HU00N](HU00N) | | S | Alta | @Vinni |
-| [HU00M](HU00M) | | XS | Media | @Vinni |
-
-PU = A dificultad de la HU
-
-
-
-### Información complementaria
-La descripción de las historias de usuario deberían implementar unos criterios mínimos llamados en metodología ágil como INVEST, descargue el documento y revise conceptos y ejemplos. 
-[Generalidades_INVEST.pdf](https://github.com/user-attachments/files/19255640/Generalidades_INVEST.pdf)
-
-
----
-
-# Revisión
-
-| Criterio | Comentario | Realizado por | Solucionado |
-|----------|------------|---------------|-------------|
-|  Completo | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Consistente | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Negociable | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Valiosa | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Estimable | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Pequeña | << Comentario >>  |  @Usuario | <<Si/No>> |
-|  Comprobable | << Comentario >>  |  @Usuario | <<Si/No>> |
+| [HU001](HU001.md) | Registrarse en el sistema | S | Alta | @Juan |
+| [HU002](HU002.md) | Iniciar sesión en el sistema | XS | Alta | @Juan |
+| [HU003](HU003.md) | Registrar depósito de garantía | M | Alta | @Juan |
+| [HU004](HU004.md) | Consultar cupo de crédito disponible | XS | Media | @Juan |
+| [HU005](HU005.md) | Crear pedido de productos | M | Alta | @Juan |
+| [HU006](HU006.md) | Modificar pedido pendiente | S | Media | @Juan |
+| [HU007](HU007.md) | Eliminar pedido pendiente | XS | Media | @Juan |
+| [HU008](HU008.md) | Realizar pago de pedido con crédito | M | Alta | @Juan |
+| [HU009](HU009.md) | Consultar listado de pedidos | S | Media | @Juan |
+| [HU010](HU010.md) | Generar reporte de pedidos en Excel | S | Baja | @Juan |
