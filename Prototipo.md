@@ -1,1 +1,7 @@
-<img width="1383" height="947" alt="image" src="https://github.com/user-attachments/assets/7be2f1f4-8712-44ff-9c2c-a101b886dd8e" />
+## Prototipo del sistema
+
+A continuación se presenta el prototipo de la interfaz del aplicativo desarrollado en Figma.
+
+<p align="center">
+  <img src="LINK_IMAGEN" width="750">
+</p>
