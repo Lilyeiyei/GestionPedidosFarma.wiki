@@ -4,7 +4,7 @@
 #### ANALISIS ####
 * [Requerimientos](Requerimientos)
 * [Historias Usuario](historias_usuario)
-* [Requerimientos No Funcionales (RNF)](Requerimientos no funcionales)
+* [Requerimientos no funcionales](Requerimientos No Funcionales (RNF)
 ***
 #### DISEÑO ####
 * [Prototipo](Prototipo)
